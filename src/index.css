@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* --- HIDE SCROLLBAR GLOBALLY --- */
+
+/* Target HTML, Body, dan Root */
+html, body, #root {
+  /* Untuk Firefox */
+  scrollbar-width: none; 
+  
+  /* Untuk IE dan Edge lama */
+  -ms-overflow-style: none; 
+}
+
+/* Untuk Chrome, Safari, dan Edge baru */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+#root::-webkit-scrollbar {
+  display: none;
+}
